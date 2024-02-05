@@ -1,3 +1,3 @@
-AWS
-</br>
-AZURE
+* aws
+* Azure
+
